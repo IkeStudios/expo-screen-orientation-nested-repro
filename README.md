@@ -13,13 +13,17 @@ Minimal Expo Router reproduction for [expo/expo#48912](https://github.com/expo/e
 
 ### Before
 
-[Download before recording](recordings/before.mp4)
+![Stock behavior: the landscape route remains portrait](recordings/before.gif)
+
+[Full-resolution recording](recordings/before.mp4)
 
 ### After
 
-[Download after recording](recordings/after.mp4)
+![Patched behavior: the route rotates to landscape and restores portrait](recordings/after.gif)
 
-Both recordings were captured from the same simulator flow with checkpoints: open the portrait route, tap **Open landscape route**, and observe the resulting interface dimensions. The after run additionally returns to portrait.
+[Full-resolution recording](recordings/after.mp4)
+
+The inline previews play at 2x speed. Both full-resolution recordings were captured from the same simulator flow with checkpoints: open the portrait route, tap **Open landscape route**, and observe the resulting interface dimensions. The after run additionally returns to portrait.
 
 ## Run the reproduction
 
