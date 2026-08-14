@@ -13,7 +13,7 @@ Minimal Expo Router reproduction for [expo/expo#48912](https://github.com/expo/e
 
 ### Before
 
-![Stock behavior: the landscape route remains portrait](recordings/before-retimed.gif)
+![Stock behavior: the landscape route remains portrait](recordings/before-transition.gif)
 
 [Full-resolution recording](recordings/before.mp4)
 
