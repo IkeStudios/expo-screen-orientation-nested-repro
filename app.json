@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Orientation Reproduction",
+    "slug": "orientation-reproduction",
+    "scheme": "orientation-repro",
+    "orientation": "default",
+    "ios": {
+      "bundleIdentifier": "dev.ikestudios.orientationrepro",
+      "supportsTablet": false
+    },
+    "plugins": [
+      "expo-router",
+      "expo-screen-orientation",
+      "expo-dev-client",
+      "./plugins/withNestedOrientationWrappers"
+    ]
+  }
+}
